@@ -13,7 +13,7 @@ def generate_marketing_data(days: int = 90) -> None:
     end_date = datetime(2026, 11, 30)
     dates = [end_date - timedelta(days=i) for i in range(days)]
 
-    # 1. Google Ads (formato fecha YYYY-MM-DD y nombres con suciedad intencional)
+    # 1. Google Ads
     google_campaigns = [
         "Search_Brand_ES",
         "search_brand_es ",
@@ -39,7 +39,7 @@ def generate_marketing_data(days: int = 90) -> None:
 
     pd.DataFrame(google_rows).to_csv("data/raw/google_ads_raw.csv", index=False)
 
-    # 2. Meta Ads (formato fecha DD/MM/YYYY distinto al de Google)
+    # 2. Meta Ads
     meta_campaigns = [
         "FB_Retargeting_Web",
         "IG_Prospecting_Lookalike",
@@ -65,7 +65,7 @@ def generate_marketing_data(days: int = 90) -> None:
 
     pd.DataFrame(meta_rows).to_csv("data/raw/meta_ads_raw.csv", index=False)
 
-    # 3. CRM Leads (estado real de negocio e ingresos estimados)
+    # 3. CRM Leads
     sources = ["google", "facebook", "instagram", "organic", None]
     crm_rows = []
 
