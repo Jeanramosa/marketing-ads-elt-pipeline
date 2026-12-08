@@ -32,7 +32,7 @@ marketing-ads-elt-pipeline/
 ## 🚀 Roadmap & Progress
 
 - [x] **Phase 1: Synthetic Data Generation** — Python script simulating 90 days of multi-channel ad spend and CRM funnel outcomes with realistic data inconsistencies.
-- [ ] **Phase 2: Cloud Ingestion (EL)** — Python loader pushing raw datasets into Google BigQuery Sandbox.
+- [x] **Phase 2: Cloud Ingestion (EL)** — Python loader pushing raw datasets into Google BigQuery Sandbox.
 - [ ] **Phase 3: Data Modeling (T)** — Modular SQL transformations (`CTEs`, `WINDOW FUNCTIONS`) to clean campaign names, unify date formats, and join ad spend with CRM conversions.
 - [ ] **Phase 4: BI Visualization** — Interactive Looker Studio report connected to the final BigQuery mart.
 
